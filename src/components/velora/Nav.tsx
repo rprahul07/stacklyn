@@ -4,8 +4,8 @@ import { Logo } from "./Logo";
 const links = [
   { href: "/services", label: "Services" },
   { href: "/ai-automation", label: "AI Automation" },
+  { href: "/pricing", label: "Pricing" },
   { href: "/#work", label: "Work" },
-  { href: "/#stack", label: "Technology" },
   { href: "/#process", label: "Process" },
   { href: "/blog", label: "Blog" },
   { href: "/#contact", label: "Contact" },

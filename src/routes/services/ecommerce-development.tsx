@@ -124,7 +124,7 @@ const data: ServiceData = {
   faqs: [
     {
       q: "How much does an e-commerce website cost?",
-      a: "With Stacklyn, a Shopify store set up and customised for your brand typically costs $500–800. A custom e-commerce website usually costs $700–1,000, and a multi-vendor marketplace is delivered in fixed-price phases of $500–1,000 each.",
+      a: "With Stacklyn, a Shopify or WooCommerce store with up to 50 products and online payments is a $1,000 fixed-price package. A custom e-commerce website starts from $2,500, and a multi-vendor marketplace starts from $6,000, delivered in fixed-price phases.",
     },
     {
       q: "Shopify or a custom store — which should I choose?",

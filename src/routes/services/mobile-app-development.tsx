@@ -125,7 +125,7 @@ const data: ServiceData = {
   faqs: [
     {
       q: "How much does it cost to build a mobile app?",
-      a: "With Stacklyn, a simple app typically starts around $500. Most business apps — with user accounts, a backend, an admin panel, and payments — cost $500–1,000 for both iOS and Android. Complex apps are delivered in fixed-price phases. You receive a written quote after a free discovery call.",
+      a: "With Stacklyn, a simple app typically starts from $4,000. Most business apps — with user accounts, a backend, an admin panel, and payments — cost $4,000–12,000 for both iOS and Android. Complex apps are delivered in fixed-price phases. You receive a written quote after a free discovery call.",
     },
     {
       q: "How long does mobile app development take?",

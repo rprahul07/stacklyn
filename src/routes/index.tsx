@@ -19,7 +19,7 @@ const BASE_URL = "https://stacklyn.in";
 const PAGE_TITLE = "Stacklyn — Custom Software Development Company | Kerala, India";
 const PAGE_DESCRIPTION =
   "Custom software development company in Kerala, India. We build web apps, mobile apps, ERP and CRM systems, SaaS products, and AI automation for businesses worldwide.";
-const LAST_MODIFIED = "2026-10-16";
+const LAST_MODIFIED = "2026-12-06";
 
 /**
  * Homepage-specific schema only.

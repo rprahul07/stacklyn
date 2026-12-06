@@ -167,7 +167,7 @@ const data: IndustryData = {
     },
     {
       q: "How much does custom edtech software development cost?",
-      a: "A focused build such as an LMS with courses, assessments, and payments starts from $500–1,000. A full platform with live classes, proctored assessments, mobile apps, video infrastructure, and analytics typically ranges from $500–1,000 per phase depending on learner scale and feature depth.",
+      a: "A focused build such as an LMS with courses, assessments, and payments starts from $2,500. A full platform with live classes, proctored assessments, mobile apps, video infrastructure, and analytics starts with a 2-week paid discovery sprint ($1,000, credited in full to the build) and is delivered in fixed-price phases, depending on learner scale and feature depth.",
     },
     {
       q: "How do I start an edtech project with Stacklyn?",

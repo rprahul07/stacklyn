@@ -61,7 +61,7 @@ const data: HireData = {
     {
       name: "Project-Based",
       desc: "Fixed scope, fixed price. Ideal for well-defined projects with clear requirements.",
-      price: "From $500",
+      price: "From $2,500",
     },
     {
       name: "Monthly Retainer",

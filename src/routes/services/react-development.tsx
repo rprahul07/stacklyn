@@ -198,7 +198,7 @@ const data: ServiceData = {
     },
     {
       q: "What is the cost of React development at Stacklyn?",
-      a: "React frontend development starts at $500 for simple UIs. Full SaaS frontends range from $500–1,000 depending on complexity, number of pages, and feature richness.",
+      a: "React frontend development starts from $2,500 for simple UIs. Full SaaS frontends typically range from $2,500–8,000 depending on complexity, number of pages, and feature richness.",
     },
     {
       q: "How do I start a React project with Stacklyn?",

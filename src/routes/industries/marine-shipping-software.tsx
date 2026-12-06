@@ -167,7 +167,7 @@ const data: IndustryData = {
     },
     {
       q: "How much does custom marine or shipping software cost?",
-      a: "A focused module such as crew certification tracking or an inspection app starts from $500–1,000. An integrated fleet platform covering crewing, PMS, voyage analytics, and ship-shore sync typically ranges from $500–1,000 per phase depending on fleet size and integrations.",
+      a: "A focused module such as crew certification tracking or an inspection app starts from $6,000 as a pilot. An integrated fleet platform covering crewing, PMS, voyage analytics, and ship-shore sync starts with a 2-week paid discovery sprint ($1,000, credited in full to the build) and is delivered in fixed-price phases, depending on fleet size and integrations.",
     },
     {
       q: "How do I start a marine software project with Stacklyn?",

@@ -125,7 +125,7 @@ const data: ServiceData = {
   faqs: [
     {
       q: "How much does a website or web application cost?",
-      a: "With Stacklyn, a business website typically starts around $500. Custom web applications such as portals, booking systems, or dashboards usually cost $500–1,000 depending on features and integrations. Larger platforms are delivered in fixed-price phases. You get a written fixed-price quote after a free discovery call.",
+      a: "With Stacklyn, a business website is a fixed-price package: $500 for up to 5 pages or $1,000 for up to 12 pages. Custom web applications such as portals, booking systems, or dashboards start from $2,500 depending on features and integrations. Larger platforms are delivered in fixed-price phases. You get a written fixed-price quote after a free discovery call.",
     },
     {
       q: "How long does it take to build a website or web app?",

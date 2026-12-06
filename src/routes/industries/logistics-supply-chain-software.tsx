@@ -166,7 +166,7 @@ const data: IndustryData = {
     },
     {
       q: "How much does custom logistics software development cost?",
-      a: "Focused logistics modules start from $500–1,000. Full TMS or WMS platforms with driver apps, telematics integration, customer portals, and billing engines typically range from $500–1,000 per phase depending on scope and network size.",
+      a: "Focused logistics modules start from $6,000 as a pilot. Full TMS or WMS platforms with driver apps, telematics integration, customer portals, and billing engines start with a 2-week paid discovery sprint ($1,000, credited in full to the build) and are delivered in fixed-price phases, depending on scope and network size.",
     },
     {
       q: "How do I start a logistics software project with Stacklyn?",

@@ -162,7 +162,7 @@ const data: IndustryData = {
     },
     {
       q: "How much does custom mining software development cost?",
-      a: "Focused mining software modules start from $500–1,000. Integrated operations platforms with fleet telematics, GIS visualization, and multi-site support range from $500–1,000 per phase. Contact us for a scoped estimate.",
+      a: "Focused mining software modules start from $6,000 as a pilot. Integrated operations platforms with fleet telematics, GIS visualization, and multi-site support start with a 2-week paid discovery sprint ($1,000, credited in full to the build) and are delivered in fixed-price phases. Contact us for a scoped estimate.",
     },
     {
       q: "Can Stacklyn build GIS and spatial mapping features for mine operations?",

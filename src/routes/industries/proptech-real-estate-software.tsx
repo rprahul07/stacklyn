@@ -167,7 +167,7 @@ const data: IndustryData = {
     },
     {
       q: "How much does custom real estate software development cost?",
-      a: "A focused build such as an inventory and sales CRM or a broker portal starts from $500–1,000. A full platform covering inventory, bookings, collections, channel partners, customer portal, and accounting integration typically ranges from $500–1,000 per phase depending on project count and module scope.",
+      a: "A focused build such as an inventory and sales CRM or a broker portal starts from $4,000. A full platform covering inventory, bookings, collections, channel partners, customer portal, and accounting integration starts with a 2-week paid discovery sprint ($1,000, credited in full to the build) and is delivered in fixed-price phases, depending on project count and module scope.",
     },
     {
       q: "How do I start a real estate software project with Stacklyn?",

@@ -139,7 +139,7 @@ const data: ServiceData = {
     },
     {
       q: "How much does MVP development cost at Stacklyn?",
-      a: "MVP development at Stacklyn starts at $500 for simple apps. Most MVPs range from $500–1,000 depending on feature complexity, design requirements, and integrations. We provide a fixed-price quote after the discovery call.",
+      a: "MVP development at Stacklyn starts from $2,500 for simple apps. Most MVPs range from $2,500–8,000 depending on feature complexity, design requirements, and integrations. We provide a fixed-price quote after the discovery call.",
     },
     {
       q: "What is the difference between an MVP and a prototype?",

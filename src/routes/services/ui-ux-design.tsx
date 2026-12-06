@@ -120,7 +120,7 @@ const data: ServiceData = {
   faqs: [
     {
       q: "How much does UI/UX design cost?",
-      a: "With Stacklyn, UI/UX design for an MVP or a mobile app typically costs $500–1,000 depending on the number of screens and user roles. A full product redesign or design system usually costs $500–1,000 per phase. Pricing is fixed per agreed scope.",
+      a: "With Stacklyn, UI/UX design for an MVP or a mobile app typically costs $1,000–3,000 depending on the number of screens and user roles. A full product redesign or design system starts from $3,000. Pricing is fixed per agreed scope.",
     },
     {
       q: "How long does UI/UX design take?",

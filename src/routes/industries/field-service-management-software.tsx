@@ -165,7 +165,7 @@ const data: IndustryData = {
     },
     {
       q: "How much does custom field service management software cost?",
-      a: "A focused build with dispatch and a technician app starts from $500–1,000. A full FSM platform with AMC management, spare parts, customer portal, billing integration, and analytics typically ranges from $500–1,000 per phase depending on technician count and integrations.",
+      a: "A focused build with dispatch and a technician app starts from $6,000 as a pilot. A full FSM platform with AMC management, spare parts, customer portal, billing integration, and analytics starts with a 2-week paid discovery sprint ($1,000, credited in full to the build) and is delivered in fixed-price phases, depending on technician count and integrations.",
     },
     {
       q: "How do I start a field service software project with Stacklyn?",

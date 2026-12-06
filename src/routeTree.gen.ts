@@ -12,6 +12,7 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as TermsRouteImport } from './routes/terms'
 import { Route as ServicesRouteImport } from './routes/services'
 import { Route as PrivacyPolicyRouteImport } from './routes/privacy-policy'
+import { Route as PricingRouteImport } from './routes/pricing'
 import { Route as MarketsRouteImport } from './routes/markets'
 import { Route as IndustriesRouteImport } from './routes/industries'
 import { Route as HireReactDeveloperRouteImport } from './routes/hire-react-developer'
@@ -79,6 +80,11 @@ const ServicesRoute = ServicesRouteImport.update({
 const PrivacyPolicyRoute = PrivacyPolicyRouteImport.update({
   id: '/privacy-policy',
   path: '/privacy-policy',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PricingRoute = PricingRouteImport.update({
+  id: '/pricing',
+  path: '/pricing',
   getParentRoute: () => rootRouteImport,
 } as any)
 const MarketsRoute = MarketsRouteImport.update({
@@ -388,6 +394,7 @@ export interface FileRoutesByFullPath {
   '/hire-react-developer': typeof HireReactDeveloperRoute
   '/industries': typeof IndustriesRouteWithChildren
   '/markets': typeof MarketsRouteWithChildren
+  '/pricing': typeof PricingRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/services': typeof ServicesRouteWithChildren
   '/terms': typeof TermsRoute
@@ -442,6 +449,7 @@ export interface FileRoutesByTo {
   '/hire-nextjs-developer': typeof HireNextjsDeveloperRoute
   '/hire-nodejs-developer': typeof HireNodejsDeveloperRoute
   '/hire-react-developer': typeof HireReactDeveloperRoute
+  '/pricing': typeof PricingRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/terms': typeof TermsRoute
   '/ai-automation/$slug': typeof AiAutomationSlugRoute
@@ -500,6 +508,7 @@ export interface FileRoutesById {
   '/hire-react-developer': typeof HireReactDeveloperRoute
   '/industries': typeof IndustriesRouteWithChildren
   '/markets': typeof MarketsRouteWithChildren
+  '/pricing': typeof PricingRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/services': typeof ServicesRouteWithChildren
   '/terms': typeof TermsRoute
@@ -560,6 +569,7 @@ export interface FileRouteTypes {
     | '/hire-react-developer'
     | '/industries'
     | '/markets'
+    | '/pricing'
     | '/privacy-policy'
     | '/services'
     | '/terms'
@@ -614,6 +624,7 @@ export interface FileRouteTypes {
     | '/hire-nextjs-developer'
     | '/hire-nodejs-developer'
     | '/hire-react-developer'
+    | '/pricing'
     | '/privacy-policy'
     | '/terms'
     | '/ai-automation/$slug'
@@ -671,6 +682,7 @@ export interface FileRouteTypes {
     | '/hire-react-developer'
     | '/industries'
     | '/markets'
+    | '/pricing'
     | '/privacy-policy'
     | '/services'
     | '/terms'
@@ -730,6 +742,7 @@ export interface RootRouteChildren {
   HireReactDeveloperRoute: typeof HireReactDeveloperRoute
   IndustriesRoute: typeof IndustriesRouteWithChildren
   MarketsRoute: typeof MarketsRouteWithChildren
+  PricingRoute: typeof PricingRoute
   PrivacyPolicyRoute: typeof PrivacyPolicyRoute
   ServicesRoute: typeof ServicesRouteWithChildren
   TermsRoute: typeof TermsRoute
@@ -757,6 +770,13 @@ declare module '@tanstack/react-router' {
       path: '/privacy-policy'
       fullPath: '/privacy-policy'
       preLoaderRoute: typeof PrivacyPolicyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/pricing': {
+      id: '/pricing'
+      path: '/pricing'
+      fullPath: '/pricing'
+      preLoaderRoute: typeof PricingRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/markets': {
@@ -1281,6 +1301,7 @@ const rootRouteChildren: RootRouteChildren = {
   HireReactDeveloperRoute: HireReactDeveloperRoute,
   IndustriesRoute: IndustriesRouteWithChildren,
   MarketsRoute: MarketsRouteWithChildren,
+  PricingRoute: PricingRoute,
   PrivacyPolicyRoute: PrivacyPolicyRoute,
   ServicesRoute: ServicesRouteWithChildren,
   TermsRoute: TermsRoute,

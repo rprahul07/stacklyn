@@ -166,7 +166,7 @@ const data: IndustryData = {
     },
     {
       q: "How much does custom insurance software development cost?",
-      a: "A focused module such as a customer self-service portal, claims intimation app, or commission engine starts from $500–1,000. A full platform with policy administration, rating and bind, claims, channel portals, and renewals typically ranges from $500–1,000 per phase depending on product lines and integrations.",
+      a: "A focused module such as a customer self-service portal, claims intimation app, or commission engine starts from $6,000 as a pilot. A full platform with policy administration, rating and bind, claims, channel portals, and renewals starts with a 2-week paid discovery sprint ($1,000, credited in full to the build) and is delivered in fixed-price phases, depending on product lines and integrations.",
     },
     {
       q: "How do I start an insurance software project with Stacklyn?",

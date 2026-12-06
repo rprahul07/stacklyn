@@ -165,7 +165,7 @@ const data: IndustryData = {
     },
     {
       q: "How much does custom workforce management software cost?",
-      a: "Focused modules start from $500–1,000. Full workforce management platforms with biometric integration, contractor portal, payroll engine, and analytics dashboards range from $500–1,000 per phase. Contact us for a scoped estimate.",
+      a: "Focused modules start from $6,000 as a pilot. Full workforce management platforms with biometric integration, contractor portal, payroll engine, and analytics dashboards start with a 2-week paid discovery sprint ($1,000, credited in full to the build) and are delivered in fixed-price phases. Contact us for a scoped estimate.",
     },
     {
       q: "How do I start a workforce management software project with Stacklyn?",

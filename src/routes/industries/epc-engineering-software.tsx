@@ -163,7 +163,7 @@ const data: IndustryData = {
     },
     {
       q: "How much does EPC software development cost?",
-      a: "Focused modules (EDCS, vendor tracking, field inspection app) start from $500–1,000. Full integrated EPC project management platforms range from $500–1,000 per phase depending on scope and integrations. Contact us for a detailed estimate.",
+      a: "Focused modules (EDCS, vendor tracking, field inspection app) start from $6,000 as a pilot. Full integrated EPC project management platforms start with a 2-week paid discovery sprint ($1,000, credited in full to the build) and are delivered in fixed-price phases, depending on scope and integrations. Contact us for a detailed estimate.",
     },
     {
       q: "How do I start a software project with Stacklyn for my EPC company?",

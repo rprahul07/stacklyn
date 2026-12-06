@@ -43,7 +43,36 @@ export function Hero() {
             </a>
           </div>
 
-          <div className="mt-12 grid grid-cols-3 max-w-md gap-6 text-sm">
+          <div className="mt-8 grid sm:grid-cols-2 gap-3 max-w-xl">
+            <a
+              href="/pricing#packages"
+              className="rounded-xl border border-border bg-background px-4 py-3 hover:border-primary/40 transition-colors"
+            >
+              <div className="text-[11px] font-semibold uppercase tracking-wider text-primary">
+                Small business
+              </div>
+              <div className="mt-1 text-sm font-medium text-foreground">
+                Fixed-price packages from $500
+              </div>
+              <div className="text-xs text-muted-foreground">Websites, online stores, chatbots</div>
+            </a>
+            <a
+              href="/pricing#enterprise"
+              className="rounded-xl border border-border bg-background px-4 py-3 hover:border-primary/40 transition-colors"
+            >
+              <div className="text-[11px] font-semibold uppercase tracking-wider text-primary">
+                Enterprise &amp; industrial
+              </div>
+              <div className="mt-1 text-sm font-medium text-foreground">
+                Start with a 2-week discovery
+              </div>
+              <div className="text-xs text-muted-foreground">
+                $1,000, credited in full to your build
+              </div>
+            </a>
+          </div>
+
+          <div className="mt-10 grid grid-cols-3 max-w-md gap-6 text-sm">
             {[
               ["10+", "Projects"],
               ["100%", "Satisfaction"],

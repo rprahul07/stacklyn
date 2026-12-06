@@ -15,7 +15,7 @@ const projectTypes = [
   "Cloud / DevOps",
   "Other",
 ];
-const budgets = ["$500 – $750", "$750 – $1,000", "Larger project (in phases)", "Not sure yet"];
+const budgets = ["$500 – $1,000", "$1,000 – $5,000", "$5,000 – $25,000", "$25,000+", "Not sure yet"];
 
 const CONTACT_EMAIL = "projects@stacklyn.in";
 const CONTACT_PHONE = "+91 95444 51720";

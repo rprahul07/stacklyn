@@ -61,7 +61,7 @@ const data: HireData = {
     {
       name: "Project-Based",
       desc: "Fixed scope and price for complete React frontend projects.",
-      price: "From $500",
+      price: "From $2,500",
     },
     {
       name: "Monthly Retainer",
@@ -109,7 +109,7 @@ const data: HireData = {
     },
     {
       q: "What is the cost of hiring a React developer from Stacklyn?",
-      a: "React developer retainers start at $2,400/month for a part-time engagement. Full-time dedicated React developers cost $3,000–3,800/month. Project-based work starts at $500 for defined-scope frontend projects, and hourly consulting is $65–95/hour.",
+      a: "React developer retainers start at $2,400/month for a part-time engagement. Full-time dedicated React developers cost $3,000–3,800/month. Project-based work starts at $2,500 for defined-scope frontend projects, and hourly consulting is $65–95/hour.",
     },
     {
       q: "Does Stacklyn use TypeScript for React development?",

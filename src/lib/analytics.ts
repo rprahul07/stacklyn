@@ -10,7 +10,8 @@ export type LeadMethod =
   | "email"
   | "contact_form"
   | "whatsapp_fallback"
-  | "estimator";
+  | "estimator"
+  | "pricing";
 
 /**
  * Sends a GA4 `generate_lead` event. Mark `generate_lead` as a key event in

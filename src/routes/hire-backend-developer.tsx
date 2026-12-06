@@ -68,7 +68,7 @@ const data: HireData = {
     {
       name: "Project-Based",
       desc: "Fixed-price backend development for APIs, databases, and complete backend systems.",
-      price: "From $500",
+      price: "From $2,500",
     },
     {
       name: "Monthly Retainer",
@@ -124,7 +124,7 @@ const data: HireData = {
     },
     {
       q: "What is the cost of hiring a backend developer from Stacklyn?",
-      a: "Backend developer retainers start at $2,500/month for a part-time engagement. Full-time dedicated backend developers cost $3,000–4,000/month. Project-based work starts at $500 for a defined scope, and consulting is billed at $65–95/hour.",
+      a: "Backend developer retainers start at $2,500/month for a part-time engagement. Full-time dedicated backend developers cost $3,000–4,000/month. Project-based work starts at $2,500 for a defined scope, and consulting is billed at $65–95/hour.",
     },
     {
       q: "Does Stacklyn build REST APIs?",

@@ -27,7 +27,7 @@ function TermsPage() {
       title="Terms of Use"
       eyebrow="Legal"
       intro="These terms apply to your use of the stacklyn.in website. By using the site, you agree to them."
-      lastUpdated="23 September 2026"
+      lastUpdated="6 December 2026"
     >
       <h2>About this website</h2>
       <p>
@@ -39,8 +39,9 @@ function TermsPage() {
 
       <h2>Prices and estimates</h2>
       <p>
-        Prices, ranges, timelines, and results of our cost estimator are indicative only. They
-        depend on scope and are confirmed only in a written proposal after discovery.
+        Package prices on our pricing page are fixed for the scope described there. Other prices,
+        ranges, timelines, and results of our cost estimator are indicative only. They depend on
+        scope and are confirmed in a written proposal before work starts.
       </p>
 
       <h2>Content and intellectual property</h2>

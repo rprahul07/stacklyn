@@ -166,7 +166,7 @@ const data: IndustryData = {
     },
     {
       q: "How much does custom healthcare software development cost?",
-      a: "A focused module such as a patient portal, teleconsultation product, or LIS starts from $500–1,000. A full hospital management system with EMR, departmental modules, interoperability, and insurance workflows typically ranges from $500–1,000 per phase depending on department count and integrations.",
+      a: "A focused module such as a patient portal, teleconsultation product, or LIS starts from $6,000 as a pilot. A full hospital management system with EMR, departmental modules, interoperability, and insurance workflows starts with a 2-week paid discovery sprint ($1,000, credited in full to the build) and is delivered in fixed-price phases, depending on department count and integrations.",
     },
     {
       q: "How do I start a healthcare software project with Stacklyn?",

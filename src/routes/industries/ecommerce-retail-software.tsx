@@ -167,7 +167,7 @@ const data: IndustryData = {
     },
     {
       q: "How much does custom e-commerce development cost?",
-      a: "A headless storefront with catalogue, cart, checkout, and payment integration starts from $500–1,000. A full commerce platform with OMS, inventory, POS, marketplace features, and ERP integration typically ranges from $500–1,000 per phase depending on channel count and catalogue complexity.",
+      a: "A headless storefront with catalogue, cart, checkout, and payment integration starts from $2,500. A full commerce platform with OMS, inventory, POS, marketplace features, and ERP integration starts with a 2-week paid discovery sprint ($1,000, credited in full to the build) and is delivered in fixed-price phases, depending on channel count and catalogue complexity.",
     },
     {
       q: "How do I start an e-commerce project with Stacklyn?",

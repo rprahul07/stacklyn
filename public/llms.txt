@@ -35,15 +35,15 @@ Stacklyn delivers custom software for businesses that need tailored platforms be
 URL: https://stacklyn.in/services/custom-software-development
 
 ### Web Application & Website Development
-Fast, SEO-ready business websites and custom web applications: customer and vendor portals, booking and ordering systems, dashboards, and admin panels. Typical cost: websites from about $500; web apps $500–1,000.
+Fast, SEO-ready business websites and custom web applications: customer and vendor portals, booking and ordering systems, dashboards, and admin panels. Typical cost: fixed-price website packages at $500–1,000; custom web apps from $2,500.
 URL: https://stacklyn.in/services/web-development
 
 ### Mobile App Development (iOS & Android)
-Cross-platform iOS and Android apps with Flutter and React Native, including the backend, admin panel, and App Store and Google Play publishing. Typical cost: $500–1,000 for most business apps.
+Cross-platform iOS and Android apps with Flutter and React Native, including the backend, admin panel, and App Store and Google Play publishing. Typical cost: from $4,000; most business apps cost $4,000–12,000.
 URL: https://stacklyn.in/services/mobile-app-development
 
 ### ERP & CRM Development
-Custom ERP, CRM, inventory, billing, and HR software that fits the client's process, with Tally, Zoho, and QuickBooks integration and no per-user fees, delivered in fixed-price modules ($500–1,000 per module).
+Custom ERP, CRM, inventory, billing, and HR software that fits the client's process, with Tally, Zoho, and QuickBooks integration and no per-user fees, delivered in fixed-price modules (from $4,000 per module).
 URL: https://stacklyn.in/services/erp-crm-development
 
 ### E-commerce Development
@@ -85,6 +85,16 @@ URL: https://stacklyn.in/services/ai-development
 ### MVP Development
 Stacklyn builds startup MVPs in 8–12 weeks using modern, scalable technologies. Services include product scoping, UI/UX design, full stack development, cloud deployment, and post-launch iteration.
 URL: https://stacklyn.in/services/mvp-development
+
+## Pricing
+
+Stacklyn publishes three levels of pricing, in US dollars. Full details: https://stacklyn.in/pricing
+
+- **Fixed-price packages (small businesses and startups):** Starter Website $500 (up to 5 pages, 2 weeks); Business Website or Online Store $1,000 (up to 12 pages, or a Shopify or WooCommerce store with up to 50 products, 3 weeks); Chatbot or Automation $750 (2 weeks).
+- **Custom builds (growing companies):** web apps, portals and MVPs from $2,500; mobile apps (iOS and Android) and ERP or CRM modules from $4,000.
+- **Enterprise and industrial:** a 2-week paid discovery sprint ($1,000, credited in full to the build); pilots (one module, one site) from $6,000; full platforms delivered in fixed-price phases, quoted after discovery.
+- **Developer rates:** dedicated developers from $2,400 per month (AI engineers from $3,500 per month); senior consulting $65–95 per hour (AI $95–140 per hour).
+- **Terms:** fixed price in writing; staged payments (50% upfront and 50% at launch for packages, per milestone for larger projects); 30 days of free bug fixes after launch; the client owns the code; NDA on request; weekly demos; payment in USD, EUR or GBP by PayPal, Wise or bank transfer.
 
 ## Industries Stacklyn Serves
 
@@ -165,7 +175,7 @@ URL: https://stacklyn.in/industries/proptech-real-estate-software
 ## Guides and Tools
 
 ### How Much Does Custom Oil & Gas and HSE Software Cost? (2026 Guide)
-With an India-based engineering team, a focused oil and gas or HSE module — such as a digital permit to work, incident management, or ICV reporting tool — typically costs $500–1,000 to build. Integrated platforms covering several modules, sites, and integrations usually cost $500–1,000 per phase. Offline apps, Arabic interfaces, integrations, and the number of sites drive the price.
+With an India-based engineering team, a focused oil and gas or HSE module — such as a digital permit to work, incident management, or ICV reporting tool — typically costs $6,000–12,000 to build. Integrated platforms covering several modules, sites, and integrations start with a 2-week paid discovery sprint ($1,000, credited in full to the build) and are delivered in fixed-price phases. Offline apps, Arabic interfaces, integrations, and the number of sites drive the price.
 URL: https://stacklyn.in/blog/custom-oil-gas-software-cost
 
 ### Outsourcing Oil & Gas Software Development to India: A Buyer's Checklist

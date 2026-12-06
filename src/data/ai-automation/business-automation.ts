@@ -126,7 +126,7 @@ export const businessAutomationPages: AIAutomationPage[] = [
       },
       {
         q: "How much does business process automation cost in India?",
-        a: "Individual workflow automations typically start from $500–1,000 each. Automation programmes covering several departments with integrations, approval layers, and monitoring usually range from $500–1,000 per phase.",
+        a: "A single workflow automation is a $750 fixed-price package. Automation programmes covering several departments with integrations, approval layers, and monitoring start from $2,500 and are delivered in fixed-price phases.",
       },
       {
         q: "Can you automate Tally?",
@@ -281,7 +281,7 @@ export const businessAutomationPages: AIAutomationPage[] = [
       },
       {
         q: "How much do n8n automation services cost?",
-        a: "Individual workflows typically start from $500–1,000 depending on complexity. A self-hosted n8n setup with a batch of production workflows usually ranges from $500–1,000 per phase. Ongoing maintenance retainers start from $400 per month.",
+        a: "A single workflow is a $750 fixed-price package. A self-hosted n8n setup with a batch of production workflows starts from $2,500. Ongoing maintenance retainers start from $400 per month.",
       },
       {
         q: "Can n8n integrate with Tally and WhatsApp?",
@@ -435,7 +435,7 @@ export const businessAutomationPages: AIAutomationPage[] = [
       },
       {
         q: "How much does Tally and GST automation cost?",
-        a: "Focused automations such as WhatsApp outstanding reminders or MIS reports typically start from $800. AI invoice extraction with Tally import and GSTR-2B reconciliation usually ranges from $500–1,000 depending on volume and the number of companies and branches.",
+        a: "Focused automations such as WhatsApp outstanding reminders or MIS reports are $750 fixed-price packages. AI invoice extraction with Tally import and GSTR-2B reconciliation starts from $2,500 depending on volume and the number of companies and branches.",
       },
       {
         q: "How do we get started with Tally automation?",
@@ -581,7 +581,7 @@ export const businessAutomationPages: AIAutomationPage[] = [
       },
       {
         q: "How much does AI document processing cost?",
-        a: "A pipeline for one document type, such as supplier invoices, typically starts from $500. Multi-document platforms with classification, validation, review interfaces, and ERP integration usually range from $500–1,000. Per-page AI processing costs are estimated from your volumes.",
+        a: "A pipeline for one document type, such as supplier invoices, starts from $2,500. Multi-document platforms with classification, validation, review interfaces, and ERP integration start with a 2-week paid discovery sprint ($1,000, credited in full to the build) and are delivered in fixed-price phases. Per-page AI processing costs are estimated from your volumes.",
       },
       {
         q: "How do we get started with document automation?",
@@ -715,7 +715,7 @@ export const businessAutomationPages: AIAutomationPage[] = [
       },
       {
         q: "How much does CRM implementation and automation cost?",
-        a: "A CRM setup with lead capture, assignment, and basic automation typically starts from $500. Implementations with WhatsApp, telephony, portal integrations, custom modules, and dashboards usually range from $500–1,000. CRM subscription fees are separate.",
+        a: "A CRM setup with lead capture, assignment, and basic automation starts from $1,500. Implementations with WhatsApp, telephony, portal integrations, custom modules, and dashboards start from $4,000. CRM subscription fees are separate.",
       },
       {
         q: "Should we build a custom CRM instead of using Zoho or HubSpot?",
@@ -861,7 +861,7 @@ export const businessAutomationPages: AIAutomationPage[] = [
       },
       {
         q: "How much does HR automation cost?",
-        a: "Focused automations such as interview scheduling or onboarding document collection typically start from $500. Recruitment platforms with AI screening, candidate portals, and HRMS integration usually range from $500–1,000.",
+        a: "Focused automations such as interview scheduling or onboarding document collection are $750 fixed-price packages. Recruitment platforms with AI screening, candidate portals, and HRMS integration start from $4,000.",
       },
       {
         q: "Can an AI chatbot answer employee HR questions?",

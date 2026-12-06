@@ -165,7 +165,7 @@ const data: IndustryData = {
     },
     {
       q: "How much does custom facility management software cost?",
-      a: "A focused module such as a helpdesk with technician app or a PPM scheduler starts from $500–1,000. A full CAFM platform with SLA engine, tenant portal, energy tracking, and workforce modules typically ranges from $500–1,000 per phase depending on portfolio size and integrations.",
+      a: "A focused module such as a helpdesk with technician app or a PPM scheduler starts from $6,000 as a pilot. A full CAFM platform with SLA engine, tenant portal, energy tracking, and workforce modules starts with a 2-week paid discovery sprint ($1,000, credited in full to the build) and is delivered in fixed-price phases, depending on portfolio size and integrations.",
     },
     {
       q: "How do I start a facility management software project with Stacklyn?",

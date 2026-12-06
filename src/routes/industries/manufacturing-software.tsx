@@ -167,7 +167,7 @@ const data: IndustryData = {
     },
     {
       q: "How much does custom manufacturing software development cost?",
-      a: "A focused module such as an OEE dashboard or digital quality inspection starts from $500–1,000. A full MES with machine connectivity, traceability, maintenance, and multi-plant rollout typically ranges from $500–1,000 per phase depending on line count and integration complexity.",
+      a: "A focused module such as an OEE dashboard or digital quality inspection starts from $6,000 as a pilot. A full MES with machine connectivity, traceability, maintenance, and multi-plant rollout starts with a 2-week paid discovery sprint ($1,000, credited in full to the build) and is delivered in fixed-price phases, depending on line count and integration complexity.",
     },
     {
       q: "How do I start a manufacturing software project with Stacklyn?",

@@ -61,7 +61,7 @@ const data: HireData = {
     {
       name: "Project-Based",
       desc: "Fixed-price AI feature development — chatbots, RAG systems, document intelligence.",
-      price: "From $500",
+      price: "From $2,500",
     },
     {
       name: "Monthly Retainer",
@@ -121,7 +121,7 @@ const data: HireData = {
     },
     {
       q: "What is the cost of hiring an AI developer from Stacklyn?",
-      a: "AI developer retainers start at $3,500/month for a dedicated engineer. Project-based AI features start at $500 for a defined scope. Consulting rates are $95–140/hour for architecture reviews, model selection, and RAG strategy.",
+      a: "AI developer retainers start at $3,500/month for a dedicated engineer. Project-based AI features start at $2,500 for a defined scope. Consulting rates are $95–140/hour for architecture reviews, model selection, and RAG strategy.",
     },
     {
       q: "Does Stacklyn build RAG systems?",

@@ -160,7 +160,7 @@ const data: IndustryData = {
     },
     {
       q: "How much does custom construction software development cost?",
-      a: "Focused construction modules start from $500–1,000. Integrated project controls platforms with ERP and scheduling integrations, offline mobile apps, and multi-project support typically range from $500–1,000 per phase. We provide a fixed scoped estimate after discovery.",
+      a: "Focused construction modules start from $6,000 as a pilot. Integrated project controls platforms with ERP and scheduling integrations, offline mobile apps, and multi-project support start with a 2-week paid discovery sprint ($1,000, credited in full to the build) and are delivered in fixed-price phases. We provide a fixed scoped estimate after discovery.",
     },
     {
       q: "Is custom software better than off-the-shelf construction ERP?",

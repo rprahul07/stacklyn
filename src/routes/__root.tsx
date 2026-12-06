@@ -112,8 +112,8 @@ const siteSchema = {
         "Worldwide",
       ],
       priceRange: "$$",
-      currenciesAccepted: "USD, INR",
-      paymentAccepted: "Bank Transfer, Wire Transfer",
+      currenciesAccepted: "USD, EUR, GBP, INR",
+      paymentAccepted: "Bank Transfer, Wire Transfer, PayPal, Wise",
       serviceType: [
         "Custom Software Development",
         "Web Application Development",

@@ -124,7 +124,7 @@ const data: ServiceData = {
   faqs: [
     {
       q: "How much does custom ERP or CRM software cost?",
-      a: "With Stacklyn, a focused CRM or a single ERP module (for example inventory or billing) typically costs $500–1,000. A multi-module ERP is delivered in phases of $500–1,000 each, depending on modules, users, and integrations. Each phase has a fixed price agreed before work starts.",
+      a: "With Stacklyn, a focused CRM or a single ERP module (for example inventory or billing) typically starts from $4,000. A multi-module ERP starts with a 2-week paid discovery sprint ($1,000, credited in full to the build) and is delivered in phases, depending on modules, users, and integrations. Each phase has a fixed price agreed before work starts.",
     },
     {
       q: "How long does it take to build an ERP?",

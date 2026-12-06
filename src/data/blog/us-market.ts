@@ -88,7 +88,7 @@ export const usMarketPosts: BlogPost[] = [
       },
       {
         q: "How much does AI automation cost for a small business?",
-        a: "A focused workflow automation generally starts from about $500. A supervised AI agent pilot with multiple integrations and evaluation usually starts from $800. Model and software usage costs depend on volume.",
+        a: "A single workflow automation is a $750 fixed-price package. A supervised AI agent pilot with multiple integrations and evaluation usually starts from $6,000. Model and software usage costs depend on volume.",
       },
       {
         q: "How long does an AI automation project take?",
@@ -390,7 +390,7 @@ export const usMarketPosts: BlogPost[] = [
       },
       {
         q: "How much does oil and gas AI automation cost?",
-        a: "Focused document or knowledge workflow pilots generally start from $500. Larger integrations are best delivered in phases after the data quality, controls, and operational users are understood.",
+        a: "Focused document or knowledge workflow pilots generally start from $2,500. Larger integrations are best delivered in phases after the data quality, controls, and operational users are understood.",
       },
     ],
     related: [

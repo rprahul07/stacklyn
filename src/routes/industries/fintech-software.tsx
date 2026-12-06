@@ -166,7 +166,7 @@ const data: IndustryData = {
     },
     {
       q: "How much does custom fintech software development cost?",
-      a: "A focused module such as a KYC journey, collections app, or reconciliation engine starts from $500–1,000. A full lending platform with LOS, LMS, payments, collections, and reporting typically ranges from $500–1,000 per phase depending on product complexity and integration count.",
+      a: "A focused module such as a KYC journey, collections app, or reconciliation engine starts from $6,000 as a pilot. A full lending platform with LOS, LMS, payments, collections, and reporting starts with a 2-week paid discovery sprint ($1,000, credited in full to the build) and is delivered in fixed-price phases, depending on product complexity and integration count.",
     },
     {
       q: "How do I start a fintech software project with Stacklyn?",

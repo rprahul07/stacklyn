@@ -62,7 +62,7 @@ const data: HireData = {
     {
       name: "Project-Based",
       desc: "Fixed scope for complete Next.js apps, SaaS products, or marketing sites.",
-      price: "From $500",
+      price: "From $2,500",
     },
     {
       name: "Monthly Retainer",
@@ -118,7 +118,7 @@ const data: HireData = {
     },
     {
       q: "What is the cost of hiring a Next.js developer from Stacklyn?",
-      a: "Monthly retainers start at $2,600 for a part-time engagement. Full-time dedicated Next.js developers cost $3,000–4,000/month. Project-based work starts at $500, and consulting is billed at $65–95/hour.",
+      a: "Monthly retainers start at $2,600 for a part-time engagement. Full-time dedicated Next.js developers cost $3,000–4,000/month. Project-based work starts at $2,500, and consulting is billed at $65–95/hour.",
     },
     {
       q: "Does Stacklyn use the Next.js App Router?",

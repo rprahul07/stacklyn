@@ -144,7 +144,7 @@ const data: ServiceData = {
     },
     {
       q: "What is the cost of building an AI application?",
-      a: "AI application development at Stacklyn starts at $500 for basic AI integrations. Full AI-powered products range from $500–1,000 depending on complexity. Ongoing LLM API costs (OpenAI, Anthropic) are billed to your account at provider rates.",
+      a: "At Stacklyn, a chatbot or single automation is a $750 fixed-price package, custom AI integrations start from $2,500, and full AI-powered products are delivered in fixed-price phases depending on complexity. Ongoing LLM API costs (OpenAI, Anthropic) are billed to your account at provider rates.",
     },
     {
       q: "How long does it take to build an AI application?",

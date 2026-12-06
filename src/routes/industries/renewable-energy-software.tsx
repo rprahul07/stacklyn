@@ -169,7 +169,7 @@ const data: IndustryData = {
     },
     {
       q: "How much does renewable energy software development cost?",
-      a: "A focused module such as a monitoring dashboard or O&M ticketing system starts from $500–1,000. A full portfolio platform with multi-OEM data acquisition, loss analytics, field apps, and automated reporting typically ranges from $500–1,000 per phase depending on site count and integrations.",
+      a: "A focused module such as a monitoring dashboard or O&M ticketing system starts from $6,000 as a pilot. A full portfolio platform with multi-OEM data acquisition, loss analytics, field apps, and automated reporting starts with a 2-week paid discovery sprint ($1,000, credited in full to the build) and is delivered in fixed-price phases, depending on site count and integrations.",
     },
     {
       q: "How do I start a renewable energy software project with Stacklyn?",
