@@ -138,7 +138,7 @@ const data: ServiceData = {
     },
     {
       q: "How much does custom software development cost?",
-      a: "Custom software development at Stacklyn starts at $3,600 for smaller internal tools. Enterprise applications and SaaS platforms range from $12,000–60,000. Cost depends on complexity, integrations, users, and timeline. We provide detailed estimates after discovery.",
+      a: "Custom software development at Stacklyn starts at $500 for smaller internal tools. Enterprise applications and SaaS platforms range from $500–1,000. Cost depends on complexity, integrations, users, and timeline. We provide detailed estimates after discovery.",
     },
     {
       q: "How long does custom software development take?",

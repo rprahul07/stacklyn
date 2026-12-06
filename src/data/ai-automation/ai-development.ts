@@ -123,7 +123,7 @@ export const aiDevelopmentPages: AIAutomationPage[] = [
       },
       {
         q: "How much does an AI chatbot cost in India?",
-        a: "A focused AI chatbot answering from your documents on one channel typically starts from $2,400. Multi-channel assistants with CRM integration, booking, human handover, and analytics usually range from $5,000–15,000. Ongoing model usage and WhatsApp messaging fees are billed at provider rates, separate from development.",
+        a: "A focused AI chatbot answering from your documents on one channel typically starts from $500. Multi-channel assistants with CRM integration, booking, human handover, and analytics usually range from $500–1,000. Ongoing model usage and WhatsApp messaging fees are billed at provider rates, separate from development.",
       },
       {
         q: "Can the chatbot reply in Malayalam?",
@@ -270,7 +270,7 @@ export const aiDevelopmentPages: AIAutomationPage[] = [
       },
       {
         q: "How much does a WhatsApp AI chatbot cost?",
-        a: "A WhatsApp assistant with AI replies, lead capture, and CRM integration typically starts from $2,000. Setups with a shared team inbox, payments, catalogue ordering, and broadcast management usually range from $4,000–12,000. Meta charges WhatsApp messaging fees separately under its published pricing.",
+        a: "A WhatsApp assistant with AI replies, lead capture, and CRM integration typically starts from $500. Setups with a shared team inbox, payments, catalogue ordering, and broadcast management usually range from $500–1,000. Meta charges WhatsApp messaging fees separately under its published pricing.",
       },
       {
         q: "Can my WhatsApp number get banned?",
@@ -428,7 +428,7 @@ export const aiDevelopmentPages: AIAutomationPage[] = [
       },
       {
         q: "How much does a Malayalam AI chatbot cost?",
-        a: "A Malayalam text chatbot for WhatsApp or web typically starts from $3,000. Voice bots with telephony integration, speech tuning, and handover usually range from $6,000–18,000 depending on call volume and integration depth. Speech, model, and telephony usage are billed at provider rates.",
+        a: "A Malayalam text chatbot for WhatsApp or web typically starts from $500. Voice bots with telephony integration, speech tuning, and handover usually range from $500–1,000 depending on call volume and integration depth. Speech, model, and telephony usage are billed at provider rates.",
       },
       {
         q: "Can the assistant switch between Malayalam and English?",
@@ -570,7 +570,7 @@ export const aiDevelopmentPages: AIAutomationPage[] = [
       },
       {
         q: "How much does AI agent development cost?",
-        a: "A single-workflow agent with a few integrations typically starts from $4,000. Multi-agent systems spanning several departments, with evaluation harnesses and approval workflows, usually range from $12,000–45,000. Model usage costs depend on task volume and are estimated during discovery.",
+        a: "A single-workflow agent with a few integrations typically starts from $500. Multi-agent systems spanning several departments, with evaluation harnesses and approval workflows, usually range from $500–1,000. Model usage costs depend on task volume and are estimated during discovery.",
       },
       {
         q: "Can AI agents work with Tally or Zoho?",
@@ -729,7 +729,7 @@ export const aiDevelopmentPages: AIAutomationPage[] = [
       },
       {
         q: "How much does a RAG system cost?",
-        a: "A focused knowledge assistant over one document collection typically starts from $3,600. Enterprise RAG with multiple connectors, permission-aware retrieval, evaluation, and on-premise options usually ranges from $10,000–40,000 depending on document volume and security requirements.",
+        a: "A focused knowledge assistant over one document collection typically starts from $500. Enterprise RAG with multiple connectors, permission-aware retrieval, evaluation, and on-premise options usually ranges from $500–1,000 depending on document volume and security requirements.",
       },
       {
         q: "How do we start a RAG project?",
@@ -868,7 +868,7 @@ export const aiDevelopmentPages: AIAutomationPage[] = [
       },
       {
         q: "How much does an AI voice agent cost?",
-        a: "A voice agent for one structured call type, such as appointment booking or reminders, typically starts from $4,000. Multi-flow agents with CRM integration, outbound campaigns, and analytics usually range from $10,000–30,000. Telephony, speech, and model usage are billed per minute at provider rates.",
+        a: "A voice agent for one structured call type, such as appointment booking or reminders, typically starts from $500. Multi-flow agents with CRM integration, outbound campaigns, and analytics usually range from $500–1,000. Telephony, speech, and model usage are billed per minute at provider rates.",
       },
       {
         q: "Can the voice agent transfer calls to our staff?",

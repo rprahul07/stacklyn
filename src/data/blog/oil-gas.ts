@@ -152,7 +152,7 @@ export const oilGasPosts: BlogPost[] = [
         heading: "Off-the-shelf or custom permit to work software?",
         paragraphs: [
           "Off-the-shelf permit software suits organisations whose procedures match the product. Custom software makes sense when your permit types, approval chains, or client-specific formats are unusual — for example a contractor working for several operators with different requirements — or when you need offline mobile apps, Arabic interfaces, or integration with maintenance systems such as SAP or Maximo.",
-          "A custom digital permit to work system for one site typically costs $6,000–12,000 to build with an India-based team, and a pilot usually goes live in 8–12 weeks.",
+          "A custom digital permit to work system for one site typically costs $500–1,000 to build with an India-based team, and a pilot usually goes live in 8–12 weeks.",
         ],
       },
     ],

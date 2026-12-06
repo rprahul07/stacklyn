@@ -178,7 +178,7 @@ const data: ServiceData = {
     },
     {
       q: "What is the cost of Next.js development at Stacklyn?",
-      a: "Next.js development starts at $2,400 for simple apps. Full Next.js SaaS products range from $6,000–30,000. Marketing sites and landing pages start at $1,200. We provide fixed-price quotes after discovery.",
+      a: "Next.js development starts at $500 for simple apps. Full Next.js SaaS products range from $500–1,000. Marketing sites and landing pages start at $500. We provide fixed-price quotes after discovery.",
     },
     {
       q: "Does Stacklyn use Prisma with Next.js?",

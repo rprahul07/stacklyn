@@ -60,7 +60,7 @@ const data: HireData = {
     {
       name: "Project-Based",
       desc: "Fixed-price MERN project with defined scope, timeline, and deliverables.",
-      price: "From $2,400",
+      price: "From $500",
     },
     {
       name: "Monthly Retainer",
@@ -114,7 +114,7 @@ const data: HireData = {
     },
     {
       q: "What is the cost of hiring a MERN developer from Stacklyn?",
-      a: "MERN developer retainers start at $2,500/month for a part-time engagement. Full-time dedicated MERN developers cost $3,000–4,000/month. Project-based engagements start at $2,400, and hourly work is billed at $65–95/hour.",
+      a: "MERN developer retainers start at $2,500/month for a part-time engagement. Full-time dedicated MERN developers cost $3,000–4,000/month. Project-based engagements start at $500, and hourly work is billed at $65–95/hour.",
     },
     {
       q: "Can one MERN developer build a complete product?",

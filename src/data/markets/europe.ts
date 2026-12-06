@@ -46,7 +46,7 @@ export const europeMarketPages: MarketPage[] = [
       {
         label: "Typical starting point",
         value:
-          "Focused workflow automations start from $2,500; supervised AI agent pilots generally start from $6,000",
+          "Focused workflow automations start from $500; supervised AI agent pilots generally start from $800",
       },
     ],
     compliance: {
@@ -137,7 +137,7 @@ export const europeMarketPages: MarketPage[] = [
       },
       {
         q: "How much does AI automation cost?",
-        a: "Focused workflow automations usually start from $2,500. A supervised agent pilot with integrations and evaluation generally starts from $6,000. Larger programmes are scoped in phases after discovery.",
+        a: "Focused workflow automations usually start from $500. A supervised agent pilot with integrations and evaluation generally starts from $800. Larger programmes are scoped in phases after discovery.",
       },
       {
         q: "How do we start an AI automation project?",
@@ -438,7 +438,7 @@ export const europeMarketPages: MarketPage[] = [
       },
       {
         q: "How much does custom oil and gas software cost?",
-        a: "A focused discovery or workflow pilot is normally scoped first. Custom operational software typically starts from $6,000 for a contained pilot and expands in phases after the real data, users, and interfaces are understood.",
+        a: "A focused discovery or workflow pilot is normally scoped first. Custom operational software typically starts from $500 for a contained pilot and expands in phases after the real data, users, and interfaces are understood.",
       },
       {
         q: "How do we start?",
@@ -503,7 +503,7 @@ export const europeMarketPages: MarketPage[] = [
       {
         label: "Typical starting point",
         value:
-          "Focused workflow automations start from $2,500; supervised AI agent pilots with integrations generally start from $6,000",
+          "Focused workflow automations start from $500; supervised AI agent pilots with integrations generally start from $800",
       },
     ],
     compliance: {
@@ -594,7 +594,7 @@ export const europeMarketPages: MarketPage[] = [
       },
       {
         q: "How much does AI automation cost for a German business?",
-        a: "Focused workflow automations generally start from $2,500. A supervised AI agent pilot with integrations and evaluation typically starts from $6,000. Larger programmes are scoped in fixed phases after discovery.",
+        a: "Focused workflow automations generally start from $500. A supervised AI agent pilot with integrations and evaluation typically starts from $800. Larger programmes are scoped in fixed phases after discovery.",
       },
       {
         q: "How do we start?",
@@ -974,7 +974,7 @@ export const europeMarketPages: MarketPage[] = [
       {
         label: "Typical starting point",
         value:
-          "Focused workflow automations from $2,500; supervised agent pilots with integrations generally from $6,000",
+          "Focused workflow automations from $500; supervised agent pilots with integrations generally from $800",
       },
     ],
     compliance: {
@@ -1065,7 +1065,7 @@ export const europeMarketPages: MarketPage[] = [
       },
       {
         q: "How much does AI automation cost for a Scandinavian business?",
-        a: "Focused workflow automations start from $2,500. Supervised AI agent pilots with integrations and evaluation generally start from $6,000. Larger programmes are scoped in fixed phases after discovery.",
+        a: "Focused workflow automations start from $500. Supervised AI agent pilots with integrations and evaluation generally start from $800. Larger programmes are scoped in fixed phases after discovery.",
       },
       {
         q: "How do we start?",
@@ -1220,7 +1220,7 @@ export const europeMarketPages: MarketPage[] = [
       },
       {
         q: "How much does custom renewable energy software cost?",
-        a: "A focused dashboard or O&M workflow pilot generally starts from $6,000–14,000. Multi-site integrated platforms covering monitoring, field apps, and reporting are typically delivered in phases from $25,000 upward.",
+        a: "A focused dashboard or O&M workflow pilot generally starts from $500–1,000. Multi-site integrated platforms covering monitoring, field apps, and reporting are typically delivered in phases from $500 upward.",
       },
       {
         q: "Do you serve offshore wind operators?",

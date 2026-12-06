@@ -190,7 +190,7 @@ const data: ServiceData = {
     },
     {
       q: "What is the cost of Node.js development in India?",
-      a: "Node.js development at Stacklyn starts at $1,800 for simple API projects. Full backend systems range from $3,600–18,000 depending on complexity. Hourly rates are $65–95 for senior Node.js engineers.",
+      a: "Node.js development at Stacklyn starts at $500 for simple API projects. Full backend systems range from $500–1,000 depending on complexity. Hourly rates are $65–95 for senior Node.js engineers.",
     },
     {
       q: "Can Stacklyn upgrade or refactor an existing Node.js codebase?",

@@ -169,7 +169,7 @@ const data: ServiceData = {
     },
     {
       q: "What is the cost of full stack development in India?",
-      a: "Full stack development projects at Stacklyn start at approximately $2,400 for simple MVPs. Full product builds range from $6,000–36,000 depending on scope. Our hourly rates are approximately $65–95 per hour for senior engineers.",
+      a: "Full stack development projects at Stacklyn start at approximately $500 for simple MVPs. Full product builds range from $500–1,000 depending on scope. Our hourly rates are approximately $65–95 per hour for senior engineers.",
     },
     {
       q: "Does Stacklyn write tests for the code?",

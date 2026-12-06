@@ -141,7 +141,7 @@ export const specialistMarketPages: MarketPage[] = [
       },
       {
         q: "How much does ICV reporting software cost?",
-        a: "A focused ICV tracker with accounting integration and score simulation typically costs $5,000–15,000. Broader platforms combining ICV, procurement, and Emiratisation reporting are quoted after discovery.",
+        a: "A focused ICV tracker with accounting integration and score simulation typically costs $500–1,000. Broader platforms combining ICV, procurement, and Emiratisation reporting are quoted after discovery.",
       },
       {
         q: "How do we start?",
@@ -289,7 +289,7 @@ export const specialistMarketPages: MarketPage[] = [
       },
       {
         q: "How much does it cost to outsource oil and gas software to India?",
-        a: "Focused modules typically start from $6,000–14,000 and integrated platforms from $25,000–85,000. Dedicated developers cost $2,500–4,000 per month and hourly consulting is $65–95.",
+        a: "Focused modules typically start from $500–1,000 and integrated platforms from $500–1,000 per phase. Dedicated developers cost $2,500–4,000 per month and hourly consulting is $65–95.",
       },
       {
         q: "Can you work with our existing systems?",

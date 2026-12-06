@@ -175,7 +175,7 @@ const data: ServiceData = {
     },
     {
       q: "What is the cost of MERN stack development in India?",
-      a: "MERN stack development at Stacklyn starts at $2,400 for simple MVPs. Full MERN SaaS products range from $6,000–30,000. We offer fixed-price projects for well-defined scopes and hourly retainers for ongoing development.",
+      a: "MERN stack development at Stacklyn starts at $500 for simple MVPs. Full MERN SaaS products range from $500–1,000. We offer fixed-price projects for well-defined scopes and hourly retainers for ongoing development.",
     },
     {
       q: "Does Stacklyn use Next.js instead of plain React for MERN?",

@@ -15,7 +15,7 @@ const homepageFAQs = [
   },
   {
     q: "How much does custom software development cost?",
-    a: "With Stacklyn, a business website or simple web app typically starts around $2,000, a mobile app or MVP around $2,400–10,000, and larger ERP, CRM, or SaaS platforms $10,000 and up, delivered in fixed-price phases. Use our free cost estimator for a quick range, or send your requirements for a written quote within 48 hours.",
+    a: "With Stacklyn, a business website or simple web app typically costs $500–800, a mobile app or MVP $700–1,000, and larger ERP, CRM, or SaaS platforms are delivered in fixed-price phases of $500–1,000 each. Use our free cost estimator for a quick range, or send your requirements for a written quote within 48 hours.",
   },
   {
     q: "How long does it take to build an app or software?",

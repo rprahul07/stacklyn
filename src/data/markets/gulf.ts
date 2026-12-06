@@ -147,7 +147,7 @@ export const gulfMarketPages: MarketPage[] = [
       },
       {
         q: "How much does oil and gas software cost in the UAE?",
-        a: "Focused modules such as digital permit to work or ICV reporting typically start from $6,000–14,000. Integrated platforms with HSE, permits, workforce, and dashboards usually range from $25,000–85,000, delivered in fixed-price phases.",
+        a: "Focused modules such as digital permit to work or ICV reporting typically start from $500–1,000. Integrated platforms with HSE, permits, workforce, and dashboards usually range from $500–1,000 per fixed-price phase.",
       },
       {
         q: "How do we start?",
@@ -299,7 +299,7 @@ export const gulfMarketPages: MarketPage[] = [
       },
       {
         q: "How much does oil and gas software cost in Saudi Arabia?",
-        a: "Focused modules such as a digital work permit system or IKTVA reporting tool typically start from $6,000–14,000. Multi-site platforms with permits, HSE, workforce, and dashboards usually range from $25,000–85,000 in fixed-price phases.",
+        a: "Focused modules such as a digital work permit system or IKTVA reporting tool typically start from $500–1,000. Multi-site platforms with permits, HSE, workforce, and dashboards usually range from $500–1,000 per fixed-price phase.",
       },
       {
         q: "How do we start?",
@@ -447,7 +447,7 @@ export const gulfMarketPages: MarketPage[] = [
       },
       {
         q: "How much does oil and gas software cost in Qatar?",
-        a: "Focused modules such as permit to work or contractor compliance typically start from $6,000–14,000. Project platforms covering permits, HSE, workforce, and dashboards usually range from $25,000–85,000 in fixed-price phases.",
+        a: "Focused modules such as permit to work or contractor compliance typically start from $500–1,000. Project platforms covering permits, HSE, workforce, and dashboards usually range from $500–1,000 per fixed-price phase.",
       },
       {
         q: "How do we start?",
@@ -593,7 +593,7 @@ export const gulfMarketPages: MarketPage[] = [
       },
       {
         q: "How much does oil and gas software cost in Oman?",
-        a: "Focused modules such as HSE incident management or journey management typically start from $6,000–14,000. Integrated platforms covering HSE, permits, workforce, and ICV reporting usually range from $25,000–85,000 in fixed-price phases.",
+        a: "Focused modules such as HSE incident management or journey management typically start from $500–1,000. Integrated platforms covering HSE, permits, workforce, and ICV reporting usually range from $500–1,000 per fixed-price phase.",
       },
       {
         q: "How do we start?",

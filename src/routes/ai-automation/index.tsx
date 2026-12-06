@@ -19,7 +19,7 @@ const hubFaqs = [
   },
   {
     q: "How much does AI automation cost in India?",
-    a: "Simple workflow automations typically start from $500–1,500. AI chatbots and document processing projects usually start from $2,400–3,600, and AI agent or multi-department automation programmes range from $10,000 upward. AI model, speech, and WhatsApp messaging usage are billed separately at provider rates.",
+    a: "Simple workflow automations typically cost $500–800. AI chatbots and document processing projects usually cost $600–1,000, and AI agent or multi-department automation programmes are delivered in phases of $500–1,000 each. AI model, speech, and WhatsApp messaging usage are billed separately at provider rates.",
   },
   {
     q: "Can Stacklyn build AI that works in Malayalam?",

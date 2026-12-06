@@ -48,7 +48,7 @@ export const usMarketPages: MarketPage[] = [
       {
         label: "Typical starting point",
         value:
-          "Focused workflow automations start from $2,500; supervised AI agent pilots generally start from $6,000",
+          "Focused workflow automations start from $500; supervised AI agent pilots generally start from $800",
       },
     ],
     compliance: {
@@ -143,7 +143,7 @@ export const usMarketPages: MarketPage[] = [
       },
       {
         q: "How much does AI automation cost?",
-        a: "Small workflow automations usually start from $2,500. Supervised AI agent pilots with integrations and evaluation typically start from $6,000. Multi-department platforms are scoped in phases after discovery.",
+        a: "Small workflow automations usually start from $500. Supervised AI agent pilots with integrations and evaluation typically start from $800. Multi-department platforms are scoped in phases after discovery.",
       },
       {
         q: "How do we start an AI automation project?",
@@ -460,7 +460,7 @@ export const usMarketPages: MarketPage[] = [
       },
       {
         q: "How much does custom oil and gas software cost?",
-        a: "A focused module such as an offline inspection app or digital PTW pilot generally starts from $6,000–14,000. An integrated operations platform with multiple modules and integrations is commonly delivered in phased projects from $25,000 upward.",
+        a: "A focused module such as an offline inspection app or digital PTW pilot generally starts from $500–1,000. An integrated operations platform with multiple modules and integrations is commonly delivered in phased projects from $500 upward.",
       },
       {
         q: "How do we start?",

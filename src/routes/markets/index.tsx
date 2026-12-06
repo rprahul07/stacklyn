@@ -28,7 +28,7 @@ const hubFaqs = [
   },
   {
     q: "How much does custom oil and gas software cost?",
-    a: "Focused modules such as a digital permit-to-work system, ICV reporting tool, or crew rotation tracker typically start from $6,000–14,000. Integrated operations platforms with multiple modules and system integrations usually range from $25,000–85,000. We provide a fixed, phased proposal after a free discovery call.",
+    a: "Focused modules such as a digital permit-to-work system, ICV reporting tool, or crew rotation tracker typically start from $500–1,000. Integrated operations platforms with multiple modules and system integrations usually range from $500–1,000 per phase. We provide a fixed, phased proposal after a free discovery call.",
   },
 ];
 

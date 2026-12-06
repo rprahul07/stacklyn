@@ -16,7 +16,7 @@ export const buyingGuidePosts: BlogPost[] = [
     readMinutes: 7,
     dek: "Real price ranges for custom oil and gas and HSE software, what makes projects cost more, and how to budget for running costs.",
     shortAnswer:
-      "With an India-based engineering team, a focused oil and gas or HSE module — such as a digital permit to work, incident management, or ICV reporting tool — typically costs $6,000–14,000 to build. Integrated platforms covering several modules, sites, and integrations usually cost $25,000–85,000. Offline apps, Arabic interfaces, integrations, and the number of sites drive the price.",
+      "With an India-based engineering team, a focused oil and gas or HSE module — such as a digital permit to work, incident management, or ICV reporting tool — typically costs $500–1,000 to build. Integrated platforms covering several modules, sites, and integrations usually cost $500–1,000 per phase. Offline apps, Arabic interfaces, integrations, and the number of sites drive the price.",
     sections: [
       {
         heading: "Typical cost by module",
@@ -26,15 +26,15 @@ export const buyingGuidePosts: BlogPost[] = [
         table: {
           headers: ["Module", "Typical build cost", "Typical timeline"],
           rows: [
-            ["Digital permit to work", "$6,000–12,000", "8–12 weeks"],
-            ["HSE incidents, audits & inspections", "$6,000–12,000", "8–12 weeks"],
-            ["ICV / localisation reporting", "$5,000–12,000", "6–10 weeks"],
-            ["Crew rotation & competency tracking", "$5,000–10,000", "6–10 weeks"],
-            ["Document control & vendor portal", "$6,000–12,000", "8–12 weeks"],
-            ["Operations & production dashboards", "$7,000–14,000", "8–12 weeks"],
+            ["Digital permit to work", "$500–1,000", "8–12 weeks"],
+            ["HSE incidents, audits & inspections", "$500–1,000", "8–12 weeks"],
+            ["ICV / localisation reporting", "$500–1,000", "6–10 weeks"],
+            ["Crew rotation & competency tracking", "$500–1,000", "6–10 weeks"],
+            ["Document control & vendor portal", "$500–1,000", "8–12 weeks"],
+            ["Operations & production dashboards", "$500–1,000", "8–12 weeks"],
             [
               "Integrated platform (several modules, multiple sites)",
-              "$25,000–85,000",
+              "$500–1,000 per phase",
               "4–9 months, in phases",
             ],
           ],
@@ -113,7 +113,7 @@ export const buyingGuidePosts: BlogPost[] = [
     faqs: [
       {
         q: "How much does permit to work software cost?",
-        a: "A custom digital permit to work system for one site typically costs $6,000–12,000 to build with an India-based team. Offline mobile apps, Arabic interfaces, integrations, and more sites increase the cost. SaaS products are priced as ongoing per-user or per-site subscriptions instead.",
+        a: "A custom digital permit to work system for one site typically costs $500–1,000 to build with an India-based team. Offline mobile apps, Arabic interfaces, integrations, and more sites increase the cost. SaaS products are priced as ongoing per-user or per-site subscriptions instead.",
       },
       {
         q: "Why is custom software cheaper to build in India?",
@@ -230,7 +230,7 @@ export const buyingGuidePosts: BlogPost[] = [
             [
               "Fixed-price project",
               "A clearly defined module or pilot",
-              "Focused modules from $6,000",
+              "Focused modules from $500",
             ],
             [
               "Dedicated developer",
