@@ -9,40 +9,45 @@ import { trackLead } from "@/lib/analytics";
 const BASE_URL = "https://stacklyn.in";
 const PAGE_URL = `${BASE_URL}/tools/software-cost-estimator`;
 
-// Ranges follow Stacklyn's published USD pricing for focused modules and integrated platforms.
+// Every estimate falls between PRICE_FLOOR and PRICE_CAP (USD).
+const PRICE_FLOOR = 500;
+const PRICE_CAP = 1000;
+// Each extra module adds this much: modules share one platform (users, roles, admin, reporting).
+const EXTRA_MODULE = 100;
+
 const MODULES = [
-  { id: "website", label: "Business website", min: 1500, max: 4000 },
-  { id: "webapp", label: "Web app / customer portal", min: 4000, max: 12000 },
-  { id: "mobile", label: "Mobile app (iOS + Android)", min: 6000, max: 15000 },
-  { id: "ecommerce", label: "E-commerce store", min: 2000, max: 12000 },
-  { id: "erp", label: "ERP / CRM / inventory module", min: 5000, max: 12000 },
-  { id: "saas", label: "SaaS product / MVP", min: 4000, max: 12000 },
-  { id: "ptw", label: "Digital permit to work (ePTW)", min: 6000, max: 12000 },
-  { id: "hse", label: "HSE incidents, audits & inspections", min: 6000, max: 12000 },
-  { id: "icv", label: "ICV / IKTVA / localisation reporting", min: 5000, max: 12000 },
-  { id: "crew", label: "Crew rotation & competency tracking", min: 5000, max: 10000 },
-  { id: "docs", label: "Document control & vendor portal", min: 6000, max: 12000 },
-  { id: "ops", label: "Operations & production dashboards", min: 7000, max: 14000 },
-  { id: "aidocs", label: "AI document processing", min: 3000, max: 9000 },
-  { id: "assistant", label: "WhatsApp / AI assistant", min: 2400, max: 8000 },
+  { id: "website", label: "Business website", min: 500, max: 650 },
+  { id: "webapp", label: "Web app / customer portal", min: 600, max: 800 },
+  { id: "mobile", label: "Mobile app (iOS + Android)", min: 700, max: 900 },
+  { id: "ecommerce", label: "E-commerce store", min: 600, max: 800 },
+  { id: "erp", label: "ERP / CRM / inventory module", min: 650, max: 850 },
+  { id: "saas", label: "SaaS product / MVP", min: 650, max: 850 },
+  { id: "ptw", label: "Digital permit to work (ePTW)", min: 700, max: 900 },
+  { id: "hse", label: "HSE incidents, audits & inspections", min: 700, max: 900 },
+  { id: "icv", label: "ICV / IKTVA / localisation reporting", min: 650, max: 850 },
+  { id: "crew", label: "Crew rotation & competency tracking", min: 600, max: 800 },
+  { id: "docs", label: "Document control & vendor portal", min: 650, max: 850 },
+  { id: "ops", label: "Operations & production dashboards", min: 700, max: 900 },
+  { id: "aidocs", label: "AI document processing", min: 550, max: 750 },
+  { id: "assistant", label: "WhatsApp / AI assistant", min: 500, max: 700 },
 ] as const;
 
 const SCALE = [
   { id: "one", label: "1 location", factor: 1 },
-  { id: "few", label: "2–5 locations", factor: 1.2 },
-  { id: "many", label: "6+ locations", factor: 1.4 },
+  { id: "few", label: "2–5 locations", factor: 1.05 },
+  { id: "many", label: "6+ locations", factor: 1.1 },
 ] as const;
 
 const INTEGRATIONS = [
   { id: "none", label: "None", min: 0, max: 0 },
-  { id: "some", label: "1–2 systems (e.g. SAP, Tally)", min: 3000, max: 7000 },
-  { id: "many", label: "3 or more systems", min: 7000, max: 15000 },
+  { id: "some", label: "1–2 systems (e.g. SAP, Tally)", min: 50, max: 100 },
+  { id: "many", label: "3 or more systems", min: 100, max: 150 },
 ] as const;
 
 type ScaleId = (typeof SCALE)[number]["id"];
 type IntegrationId = (typeof INTEGRATIONS)[number]["id"];
 
-const roundTo500 = (value: number) => Math.round(value / 500) * 500;
+const roundTo50 = (value: number) => Math.round(value / 50) * 50;
 const usd = (value: number) => `$${value.toLocaleString("en-US")}`;
 
 function estimate(
@@ -55,43 +60,44 @@ function estimate(
 ) {
   const chosen = MODULES.filter((m) => moduleIds.includes(m.id));
   if (chosen.length === 0) return null;
-  // Modules share one platform (users, roles, admin, reporting), so combined builds cost less than the sum.
-  const shared = chosen.length > 1 ? 0.85 : 1;
-  let min = chosen.reduce((sum, m) => sum + m.min, 0) * shared;
-  let max = chosen.reduce((sum, m) => sum + m.max, 0) * shared;
+  // The priciest module is the base; each extra one adds a flat amount.
+  const base = chosen.reduce((top, m) => (m.max > top.max ? m : top));
+  const extra = (chosen.length - 1) * EXTRA_MODULE;
+  let min = base.min + extra;
+  let max = base.max + extra;
   if (arabic) {
-    min *= 1.15;
-    max *= 1.15;
+    min += 50;
+    max += 50;
   }
   if (offline) {
-    min += 4000;
-    max += 8000;
+    min += 50;
+    max += 100;
   }
   const integration = INTEGRATIONS.find((i) => i.id === integrations)!;
   min += integration.min;
   max += integration.max;
   if (gccHosting) {
-    min += 1500;
-    max += 3000;
+    min += 50;
+    max += 50;
   }
   const factor = SCALE.find((s) => s.id === scale)!.factor;
-  min = roundTo500(min * factor);
-  max = roundTo500(max * factor);
+  max = Math.min(PRICE_CAP, roundTo50(max * factor));
+  min = Math.max(PRICE_FLOOR, Math.min(roundTo50(min * factor), max - 100));
+  // Timeline follows the amount of work, not the price.
+  const effort =
+    chosen.length +
+    (offline ? 1 : 0) +
+    (integrations === "many" ? 2 : integrations === "some" ? 1 : 0) +
+    (scale === "many" ? 1 : 0);
   const timeline =
-    max <= 5000
-      ? "3–5 weeks"
-      : max < 15000
-        ? "6–10 weeks"
-        : max < 40000
-          ? "3–5 months"
-          : "5–9 months, delivered in phases";
+    effort <= 1 ? "3–6 weeks" : effort <= 3 ? "6–10 weeks" : "3–5 months, delivered in phases";
   return { min, max, timeline };
 }
 
 const faqs = [
   {
     q: "How much does custom software cost?",
-    a: "With Stacklyn, a business website typically costs $1,500–4,000, a web app or customer portal $4,000–12,000, a mobile app for iOS and Android $6,000–15,000, and an ERP or CRM module $5,000–12,000. Integrations, offline mobile apps, extra languages, and multiple locations increase the cost.",
+    a: "With Stacklyn, a business website typically costs $500–650, a web app or customer portal $600–800, a mobile app for iOS and Android $700–900, and an ERP or CRM module $650–850. Every estimate stays between $500 and $1,000; integrations, offline mobile apps, extra languages, and multiple locations move it toward the top of that range.",
   },
   {
     q: "How accurate is this estimate?",
@@ -99,7 +105,7 @@ const faqs = [
   },
   {
     q: "Why do combined modules cost less than the sum?",
-    a: "Modules share one platform — user accounts, roles, approvals, notifications, and reporting — which is built once. The estimator applies a discount when you select more than one module.",
+    a: "Modules share one platform — user accounts, roles, approvals, notifications, and reporting — which is built once. Each extra module adds about $100 instead of its full price, and the total never goes above $1,000.",
   },
   {
     q: "What running costs should we expect after launch?",
